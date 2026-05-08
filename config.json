@@ -1,0 +1,14 @@
+{
+  "telegram": {
+    "token": "YOUR_BOT_TOKEN_HERE"
+  },
+  "proxy": "",
+  "mail": {
+    "default_service": "mailgw",
+    "otp_timeout": 120
+  },
+  "limits": {
+    "max_accounts_per_run": 10,
+    "max_log_lines": 2000
+  }
+}
