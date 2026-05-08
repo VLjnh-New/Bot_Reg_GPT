@@ -1,6 +1,6 @@
 # 🤖 GPT VLJ Creator Bot
 
-Telegram bot tự động tạo tài khoản ChatGPT — **thuần Node.js**, không cần Python.  
+Telegram bot tự động tạo tài khoản ChatGPT — **thuần Node.js**, Demo.  
 Chạy được trên **Termux** (Android), Linux, macOS, Windows (WSL).
 
 ---
